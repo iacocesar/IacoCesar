@@ -29,9 +29,3 @@ A React Native Developer experienced with EC6-7, Redux Toolkit, Redux Thunk, Red
 --- 
 
 ![ReactNative](https://img.shields.io/badge/-ReactNative-61DAFB?logo=react&logoColor=white&style=for-the-badge) ![Android](https://img.shields.io/badge/android-white.svg?style=for-the-badge&logo=android&logoColor=green) ![iOS](https://img.shields.io/badge/iOS-000000.svg?style=for-the-badge&logo=apple&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-FFFFFF?logo=angular&logoColor=red&style=for-the-badge) ![ReactJS](https://img.shields.io/badge/-ReactJS-61DAFB?logo=react&logoColor=white&style=for-the-badge) ![VueJS](https://img.shields.io/badge/vue.js-000000.svg?style=for-the-badge&logo=vue.js&logoColor=44E192) ![NodeJS](https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Typescript](https://img.shields.io/badge/typescript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/VisualStudioCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Appium](https://img.shields.io/badge/appium-purple.svg?style=for-the-badge&logo=appium&logoColor=white)
-
-### Activities
-
---- 
-
-<p><img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=IacoCesar&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />&nbsp;&nbsp;<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=IacoCesar&show_icons=true&locale=en&theme=chartreuse-dark" alt="ovi" width="410" /></p>
